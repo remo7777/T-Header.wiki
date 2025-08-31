@@ -7,7 +7,10 @@
 ## 📦 Installation
 
 ```bash
-curl -LO https://raw.githubusercontent.com/remo7777/T-Header/refs/heads/master/t-header.sh
+apt update && yes | apt upgrade && apt update && apt install git fzf -y
+git clone https://github.com/remo7777/T-Header.git
+cd T-Header/
+ls
 bash t-header.sh
 ```
 
