@@ -18,10 +18,6 @@ This script installs required packages, fonts, and sets up ZSH with Oh-My-Zsh an
 
 ---
 
-Perfect! Here's how you can incorporate that note into your Markdown wiki page under a new **Troubleshooting** section:
-
----
-
 ## 🛠️ Troubleshooting
 
 **Termux Force Close Issue**  
